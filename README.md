@@ -36,7 +36,14 @@ kmong-service-skill/
 
 ## 설치
 
-Claude Code는 `kmong-service-register` 폴더를 스킬 폴더에 복사하면 됩니다.
+먼저 저장소를 내려받습니다. Git이 없다면 저장소 페이지에서 **Code → Download ZIP**으로 받아 압축을 풀어도 됩니다.
+
+```bash
+git clone https://github.com/DevYeop/kmong-service-skill.git
+cd kmong-service-skill
+```
+
+그다음 `kmong-service-register` 폴더를 Claude Code 스킬 폴더에 복사합니다.
 
 Windows (PowerShell):
 
